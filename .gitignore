@@ -1,0 +1,29 @@
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+Rplots.pdf
+.Renviron
+.Rprofile
+
+# Quarto
+.quarto/
+*_files/
+*.quarto_ipynb
+report.html
+report.docx
+
+# Outputs that the scripts write again
+data/processed/*
+!data/processed/.gitkeep
+figures/*
+!figures/.gitkeep
+
+# Private data and system files
+data/raw/private/
+.DS_Store
+Thumbs.db
+
+# Your own check of one number (agent worksheet, Part C)
+check.R
